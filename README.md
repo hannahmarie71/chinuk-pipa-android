@@ -8,7 +8,11 @@ Tap the link above on your Android phone, then open the downloaded file to insta
 
 If Obtainium is installed on your phone, tap: **[Add to Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/hannahmarie71/chinuk-pipa-android)**
 
-Or, in Obtainium: tap **Add App**, paste `https://github.com/hannahmarie71/chinuk-pipa-android`, tap **Add**, then **Install**.
+Or, in Obtainium:
+1. Tap **+ Add** (bottom right).
+2. Paste `https://github.com/hannahmarie71/chinuk-pipa-android` into **App source URL**.
+3. Tap the small **+** at the right end of that same box (there is no separate Add button).
+4. Tap **Install** (bottom right). The first time, Android asks to allow installs from Obtainium: turn on **Allow from this source**, tap back, then **Install** again.
 
 ---
 
